@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pakistani Cricketers - CSS Selectors Demo</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      margin: 20px;
+    }
+
+    #main-title {
+      color: darkgreen;
+      text-align: center;
+    }
+
+    .highlight {
+      background-color: yellow;
+      font-weight: bold;
+    }
+
+    section p {
+      color: #333;
+    }
+
+    ul > li {
+      color: darkblue;
+    }
+
+    h2 + p {
+      font-style: italic;
+      color: brown;
+    }
+
+    h3 ~ p {
+      color: teal;
+    }
+
+    a[target="_blank"] {
+      color: red;
+    }
+
+    a:hover {
+      text-decoration: underline;
+      color: orange;
+    }
+
+    p::first-letter {
+      font-size: 22px;
+      color: darkgreen;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    h2, h3, h4 {
+      text-decoration: underline;
+    }
+
+    li:nth-child(2) {
+      font-weight: bold;
+    }
+
+    p:not(.highlight) {
+      border: 1px dashed #aaa;
+      padding: 5px;
+      border-radius: 5px;
+      margin-bottom: 10px;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        background-color: #e0ffe0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <h1 id="main-title">Pakistani Cricketers</h1>
+
+  <h2>Babar Azam</h2>
+  <p>Babar Azam is the current captain of Pakistan cricket team.</p>
+  <p class="highlight">He is one of the best batsmen in the world.</p>
+  <a href="https://en.wikipedia.org/wiki/Babar_Azam" target="_blank">Read more about Babar Azam</a>
+
+  <h2>Shaheen Afridi</h2>
+  <p>Shaheen Afridi is a fast bowler known for his deadly yorkers.</p>
+  <ul>
+    <li>Left-arm pacer</li>
+    <li>Match winner (nth-child applied)</li>
+    <li>Young leader</li>
+  </ul>
+  <a href="https://en.wikipedia.org/wiki/Shaheen_Afridi" target="_blank">Read more about Shaheen Afridi</a>
+
+  <h2>Sibling Selectors Example</h2>
+  <p>This paragraph is styled with adjacent sibling selector.</p>
+
+  <h3>Shahid Afridi (Boom Boom)</h3>
+  <p>Aggressive all-rounder, famous for big sixes.</p>
+  <p>Known as Boom Boom Afridi.</p>
+  <a href="https://en.wikipedia.org/wiki/Shahid_Afridi" target="_blank">Read more about Shahid Afridi</a>
+
+  <h2>More About Players</h2>
+  <a href="https://en.wikipedia.org/wiki/Mohammad_Rizwan_(cricketer)" target="_blank">Mohammad Rizwan Wikipedia</a><br>
+  <a href="https://en.wikipedia.org/wiki/Shoaib_Akhtar" target="_blank">Shoaib Akhtar Wikipedia</a>
+
+  <h4>Note</h4>
+  <p class="highlight">This page demonstrates CSS selectors with Pakistani cricketers.</p>
+</body>
+</html>
